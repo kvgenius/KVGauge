@@ -5,7 +5,7 @@ Stream Deck Computer Component Stat Monitor
 Monitor your CPU usage, temperature, and clock speed directly on your Stream Deck!
 
 This repo follows the shared conventions in
-[gerp93/KVG_Standards](https://github.com/gerp93/KVG_Standards) (release
+[kvgenius/KVG_Standards](https://github.com/kvgenius/KVG_Standards) (release
 pipeline, licensing, etc.) — see that repo for the org-wide rules this one
 is expected to keep up with.
 
@@ -27,7 +27,7 @@ is expected to keep up with.
 
 1. **Clone or download this repository**
    ```bash
-   git clone https://github.com/gerp93/KVGauge.git
+   git clone https://github.com/kvgenius/KVGauge.git
    ```
 
 2. **Install plugin dependencies**

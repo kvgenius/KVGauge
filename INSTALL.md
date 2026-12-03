@@ -10,7 +10,7 @@
 
 1. **Download the Plugin**
    ```bash
-   git clone https://github.com/gerp93/KVGauge.git
+   git clone https://github.com/kvgenius/KVGauge.git
    cd KVGauge
    ```
 
@@ -59,7 +59,7 @@ com.gerp93.kvgauge.sdPlugin/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/gerp93/KVGauge.git
+   git clone https://github.com/kvgenius/KVGauge.git
    cd KVGauge
    ```
 
